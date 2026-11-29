@@ -1,6 +1,8 @@
 class ClaudeShield < Formula
   desc "Token-saving guardrails and multi-session runs for Claude Code"
   homepage "https://github.com/NdekoCode/claude-shield"
+  # Homebrew reads "64-apple-darwin" from the x86_64 archive names, so the version is named here.
+  version "0.1.0"
   license "MIT"
 
   on_macos do
